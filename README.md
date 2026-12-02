@@ -4,9 +4,8 @@
 
 1. To  test agaist a local instance of searchworks,  point your `settings.local.yml` to the local instance of SearchWorks.
 2. Install Gemfile `$ bundle install`
-3. Install required node modules (requires [node](https://nodejs.org/en/download) be installed) `yarn install`.
-2. Run `bin/dev`
-3. Now, you can visit http://localhost:3000/ for the Bento app
+3. Run `bin/dev`
+4. Now, you can visit http://localhost:3000/ for the Bento app
 
 
 ## Example of running a search from the Rails console
