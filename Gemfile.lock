@@ -438,7 +438,6 @@ DEPENDENCIES
   honeybadger
   http
   importmap-rails (~> 2.0)
-  json (~> 2.0)
   listen
   okcomputer
   pg
