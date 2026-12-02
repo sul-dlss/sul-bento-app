@@ -13,9 +13,6 @@ gem 'pg', group: :production
 # Use Puma as the app server
 gem 'puma', '~> 8.0'
 
-# Build JSON APIs with ease. Read more: https://github.com/rails/jbuilder
-gem 'jbuilder', '~> 2.7'
-
 gem 'config'
 gem 'http'
 gem 'honeybadger'
