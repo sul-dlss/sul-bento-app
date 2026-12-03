@@ -17,9 +17,6 @@
 !/log/.keep
 !/tmp/.keep
 
-/node_modules
-/yarn-error.log
-
 spec/examples.txt
 
 config/settings.local.yml
