@@ -15,6 +15,11 @@ class SearchController < ApplicationController
 
     result = service.search_service.search(params_q_scrubbed)
     @presenter = SearchPresenter.new(service, result, params_q_scrubbed)
+
+    respond_to do |format|
+      format.html
+      format.json { render json: { total: @presenter.formatted_total, app_link: @presenter.see_all_link } }
+    end
   end
 
   private
@@ -22,7 +27,14 @@ class SearchController < ApplicationController
   def handle_failed_search
     @service = Service.new(params[:endpoint])
 
-    render 'failed_search', status: :internal_server_error
+    respond_to do |format|
+      format.html { render 'failed_search', status: :internal_server_error }
+      # See https://jsonapi.org/format/#error-objects
+      format.json do
+        render json: { title: 'Internal Server Error', status: 500, detail: 'An unexpected error occurred' },
+               status: :internal_server_error
+      end
+    end
   end
 
   # Bots and scrapers have some queries they like to run and we know won't produce useful results. Skip processing
