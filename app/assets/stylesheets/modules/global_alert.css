@@ -1,0 +1,32 @@
+/* Matches the site-message banner on library.stanford.edu */
+.global-alert {
+  background-color: rgb(var(--stanford-illuminating-dark-rgb));
+  color: var(--stanford-black);
+  padding-block: 20px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.global-alert__icon {
+  flex-shrink: 0;
+}
+
+.global-alert__body {
+  max-width: 980px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.global-alert__body a {
+  color: var(--stanford-black);
+  font-weight: 600;
+  text-decoration: underline;
+  transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+.global-alert__body a:hover,
+.global-alert__body a:focus {
+  background-color: var(--stanford-sky);
+  color: var(--stanford-black);
+}
