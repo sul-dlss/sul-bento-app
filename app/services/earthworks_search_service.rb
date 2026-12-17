@@ -36,7 +36,7 @@ class EarthworksSearchService < AbstractSearchService
 
       return if date.blank?
 
-      "Temporal Coverage: #{date}"
+      "Temporal Coverage: #{Array(date).join(', ')}"
     end
 
     def coverage(doc)
@@ -44,7 +44,7 @@ class EarthworksSearchService < AbstractSearchService
 
       return if coverage.blank?
 
-      "Place: #{coverage}"
+      "Place: #{Array(coverage).join(', ')}"
     end
   end
 end

@@ -33,5 +33,15 @@ RSpec.describe EarthworksSearchService do
         author: nil
       )
     end
+
+    it 'joins multi-valued coverage with commas' do
+      results = service.search(query).results
+      expect(results.third.coverage).to eq 'Place: California, Marin County (Calif.)'
+    end
+
+    it 'joins multi-valued dates with commas' do
+      results = service.search(query).results
+      expect(results.third.date).to eq 'Temporal Coverage: 2016, 2017'
+    end
   end
 end
