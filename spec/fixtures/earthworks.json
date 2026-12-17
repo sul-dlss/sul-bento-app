@@ -113,7 +113,7 @@
         "dct_spatial_sm": {
           "attributes": {
             "label": "Dct Spatial Sm",
-            "value": "California"
+            "value": ["California", "Marin County (Calif.)"]
           },
           "id": "https://earthworks.stanford.edu/catalog/stanford-mw789rk2571#dct_spatial_sm",
           "type": "document_value"
@@ -121,7 +121,7 @@
         "gbl_indexYear_im": {
           "attributes": {
             "label": "Gbl Index Year Im",
-            "value": 2016
+            "value": [2016, 2017]
           },
           "id": "https://earthworks.stanford.edu/catalog/stanford-mw789rk2571#gbl_indexYear_im",
           "type": "document_value"
