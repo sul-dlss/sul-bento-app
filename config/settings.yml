@@ -9,6 +9,7 @@ enabled_searchers:
   - earthworks
   - library_website
   - libguides
+  - dataworks
 catalog:
   api_url: "https://searchworks.stanford.edu/?q=%{q}&rows=%{max}&format=json"
   query_url: "https://searchworks.stanford.edu/?q=%{q}"
@@ -51,6 +52,11 @@ earthworks:
   query_url: "https://earthworks.stanford.edu?q=%{q}"
   fetch_url: "https://earthworks.stanford.edu/catalog/%{id}"
   home_url: "https://earthworks.stanford.edu"
+dataworks:
+  api_url: "https://dataworks.stanford.edu/catalog?q=%{q}&rows=%{max}&format=json"
+  query_url: "https://dataworks.stanford.edu/catalog?q=%{q}"
+  fetch_url: "https://dataworks.stanford.edu/catalog/%{id}"
+  home_url: "https://dataworks.stanford.edu"
 subject_specialist_search:
   home_url: "https://library.stanford.edu/research-support/subject-specialists"
 quick_search:

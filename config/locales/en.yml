@@ -61,6 +61,14 @@ en:
     error_service_mesasge: "searching EarthWorks catalog"
     no_results_service_message: "a different search"
     no_results_link: "https://earthworks.stanford.edu/"
+  dataworks:
+    display_name_html: DataWorks
+    short_display_name: DataWorks
+    sub_heading_html: Explore datasets across disciplines and domains.
+    micro_display_name: dataworks
+    error_service_mesasge: "searching DataWorks"
+    no_results_service_message: "a different search"
+    no_results_link: "https://dataworks.stanford.edu/"
   subject_specialist_search:
     display_name_html: Subject specialists
     sub_heading_html: Experts who can help with research across a wide variety of subject areas.

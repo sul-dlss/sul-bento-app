@@ -1,0 +1,52 @@
+{
+  "links": {
+    "self": "https://dataworks.stanford.edu/catalog.json?q=genetics&search_field=all_fields",
+    "next": "https://dataworks.stanford.edu/catalog.json?page=2&q=genetics&search_field=all_fields",
+    "last": "https://dataworks.stanford.edu/catalog.json?page=314&q=genetics&search_field=all_fields"
+  },
+  "meta": {
+    "pages": {
+      "current_page": 1,
+      "next_page": 2,
+      "prev_page": null,
+      "total_pages": 314,
+      "limit_value": 3,
+      "offset_value": 0,
+      "total_count": 941,
+      "first_page?": true,
+      "last_page?": false
+    }
+  },
+  "data": [
+    {
+      "id": "sdr-ck072sq2582",
+      "type": null,
+      "attributes": {
+        "title": "GENEticS of Insulin Sensitivity (GENESIS) Genome Wide Association Study results files"
+      },
+      "links": {
+        "self": "https://dataworks.stanford.edu/catalog/sdr-ck072sq2582"
+      }
+    },
+    {
+      "id": "10_5061_dryad_sk3p7",
+      "type": null,
+      "attributes": {
+        "title": "Data from: Genome sequencing highlights the dynamic early history of dogs V1"
+      },
+      "links": {
+        "self": "https://dataworks.stanford.edu/catalog/10_5061_dryad_sk3p7"
+      }
+    },
+    {
+      "id": "10_5281_zenodo_6715066",
+      "type": null,
+      "attributes": {
+        "title": "Sex-biased admixture and assortative mating shape genetic variation and influence demographic inference in admixed Cabo Verdeans"
+      },
+      "links": {
+        "self": "https://dataworks.stanford.edu/catalog/10_5281_zenodo_6715066"
+      }
+    }
+  ]
+}

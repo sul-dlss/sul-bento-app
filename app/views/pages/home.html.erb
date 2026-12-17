@@ -24,7 +24,7 @@
         <div><%= t('article.sub_heading_html') %></div>
       </div>
 
-      <% %w[archives earthworks exhibits].each do |scope| %>
+      <% %w[archives earthworks exhibits dataworks].each do |scope| %>
         <div class="mb-125">
           <div class="mb-1 fw-semibold"><%= link_to t('display_name_html', scope:), Settings[scope].home_url %></div>
           <div><%= t('sub_heading_html', scope:) %></div>

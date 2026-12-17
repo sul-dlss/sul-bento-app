@@ -57,6 +57,10 @@ end
     req.ip if req.path.start_with?('/all/exhibits')
   end
 
+  Rack::Attack.throttle('req/ip/dataworks/1m', limit: 10, period: 1.minutes) do |req|
+    req.ip if req.path.start_with?('/all/dataworks')
+  end
+
     # Throttle catalog search and result requests by IP (6rpm over 5 minutes)
   Rack::Attack.throttle('req/ip/catalog/5m', limit: 30, period: 5.minutes) do |req|
     req.ip if req.path.start_with?('/all/catalog')
@@ -72,6 +76,10 @@ end
 
   Rack::Attack.throttle('req/ip/exhibits/5m', limit: 30, period: 5.minutes) do |req|
     req.ip if req.path.start_with?('/all/exhibits')
+  end
+
+  Rack::Attack.throttle('req/ip/dataworks/5m', limit: 30, period: 5.minutes) do |req|
+    req.ip if req.path.start_with?('/all/dataworks')
   end
 
   Rack::Attack.throttled_response_retry_after_header = true
