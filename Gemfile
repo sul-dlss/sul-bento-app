@@ -29,6 +29,7 @@ group :development, :test do
   gem 'debug'
   # Adds support for Capybara system testing and selenium driver
   gem 'capybara'
+  gem 'herb', '~> 0.10'
   gem 'rspec'
   gem 'rspec-rails'
   gem 'selenium-webdriver'

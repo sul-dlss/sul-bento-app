@@ -1,0 +1,8 @@
+framework: actionview
+linter:
+  enabled: true
+  rules:
+    erb-no-unsafe-raw:
+      enabled: false
+    html-require-script-nonce:
+      enabled: false

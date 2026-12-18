@@ -9,14 +9,14 @@ module ApplicationHelper
     I18n.t 'organization_name'
   end
 
-  def title(page_title = nil)
+  def page_title
     query = @query.blank? ? "" : truncate(@query, length: 40, separator: ' ', escape: false)
-    page_title ||= []
-    page_title << "#{query} |" unless query.blank?
-    page_title << " #{application_name} |" unless application_name.blank?
-    page_title << " #{organization_name}" unless organization_name.blank?
+    parts = []
+    parts << "#{query} |" unless query.blank?
+    parts << " #{application_name} |" unless application_name.blank?
+    parts << " #{organization_name}" unless organization_name.blank?
 
-    content_for :title, page_title.compact.join
+    parts.join
   end
 
   def visually_hidden_service(service_name)

@@ -151,6 +151,9 @@ GEM
     globalid (1.5.0)
       activesupport (>= 6.1)
     hashdiff (1.3.0)
+    herb (0.11.3)
+    herb (0.11.3-arm64-darwin)
+    herb (0.11.3-x86_64-linux-gnu)
     honeybadger (6.10.3)
       logger
       ostruct
@@ -424,6 +427,7 @@ DEPENDENCIES
   debug
   dlss-capistrano
   global_alerts
+  herb (~> 0.10)
   honeybadger
   http
   importmap-rails (~> 2.0)
